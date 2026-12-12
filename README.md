@@ -8,8 +8,9 @@ This repository contains the source of the paper
 ## Overview
 
 The Lorentz-capacity sub-programme obtains, conditionally, the temporal residual
-$F^\tau_n = \sqrt{1 - B_n^2}$ from the bounded Born-Infeld capacity budget of
-the admissibility cascade on $\mathrm{Heis}_3(\mathbb{Z}/q\mathbb{Z})$. The
+$F^\tau_n = \sqrt{1 - B_n^2}$ from a quadratic capacity budget of
+the admissibility cascade on $\mathrm{Heis}_3(\mathbb{Z}/q\mathbb{Z})$, postulated in `Beau2026n` and motivated
+by, not derived from, the Born-Infeld capacity axiom [A-cap]. The
 technical note `Beau2026n` and the temporal residual paper `Beau2026tp`
 give, under the hypotheses stated there, the quadratic identity
 
